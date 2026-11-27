@@ -1,0 +1,2 @@
+variant,questions_scored,of_total,answer_accuracy,citation_accuracy,false_refusal_rate,correct_refusal_rate,avg_tokens_per_question,avg_latency_s,accuracy_fact,accuracy_explanation,accuracy_comparison
+plain:hybrid:filters,40,40,0.9722222222222222,1.0,0.0,1.0,2952.675,18.417250000000003,1.0,1.0,0.5
