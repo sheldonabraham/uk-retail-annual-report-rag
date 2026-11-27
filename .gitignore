@@ -1,0 +1,6 @@
+# The PDFs and everything derived from them are the companies' copyright: link to them, don't re-host
+data/
+# Never commit secrets
+.env
+__pycache__/
+.venv/
